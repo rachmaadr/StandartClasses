@@ -1,3 +1,4 @@
+package join;
 import java.util.StringJoiner;
 
 public class StringJoinerApp {
